@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" data-look="home">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Obliviex: apps I've made</title>
+<meta name="description" content="Apps made by Obliviex: to.do, a calm to-do list, and MC Clips Organizer, a Mac app for Minecraft video files.">
+<link rel="canonical" href="https://obliviex.github.io/">
+<meta property="og:title" content="Obliviex">
+<meta property="og:description" content="The apps I've made, all in one place.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://obliviex.github.io/">
+<meta name="theme-color" content="#0e0b17">
+<link rel="icon" type="image/svg+xml" href="img/icon.svg">
+<link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#apps">Skip to the apps</a>
+<main>
+  <header class="hero" data-look="home">
+    <h1 aria-label="Obliviex">Obliviex</h1>
+    <p data-blur>The apps I've made, all in one place.</p>
+    <nav aria-label="Apps">
+      <a href="#todo"><img src="img/todo-icon.png" width="192" height="192" alt="">to.do</a>
+      <a href="#mc-clips"><img src="img/mc-clips-icon.png" width="192" height="192" alt="">MC Clips Organizer</a>
+    </nav>
+  </header>
+
+  <!-- To add an app: copy one <section>, change it, add its colors to style.css under "looks", and link it above. -->
+  <div id="apps">
+    <section class="app" id="todo" data-look="todo">
+      <div class="about">
+        <img class="icon" src="img/todo-icon.png" width="192" height="192" alt="" data-blur>
+        <h2 data-blur>to.do</h2>
+        <p data-blur>A calm to-do list with a focus timer, a daily schedule and a private tab that locks. Pick a theme, a font and a size to make it yours.</p>
+        <p class="where" data-blur>Works in your browser. Free.</p>
+        <div class="links" data-blur>
+          <a class="btn" href="https://todo-phi-silk.vercel.app/">Open to.do</a>
+          <a class="more" href="https://obliviex.github.io/to.do/">See what it does</a>
+        </div>
+      </div>
+      <figure><img src="img/todo.jpg" width="1920" height="1200" alt="to.do showing five tasks sorted by priority, next to a chart of the last seven days"></figure>
+    </section>
+
+    <section class="app" id="mc-clips" data-look="mc-clips">
+      <div class="about">
+        <img class="icon" src="img/mc-clips-icon.png" width="192" height="192" alt="" data-blur>
+        <h2 data-blur>MC Clips Organizer</h2>
+        <p data-blur>Keeps the footage, thumbnails, music, sounds and scripts for your Minecraft videos together, so you can stop searching for files.</p>
+        <p class="where" data-blur>For Macs with Apple Silicon. Free.</p>
+        <div class="links" data-blur>
+          <a class="btn" href="https://mcclipsorganizer.github.io/#install">Get it for Mac</a>
+          <a class="more" href="https://mcclipsorganizer.github.io/">See what it does</a>
+        </div>
+      </div>
+      <figure><img src="img/mc-clips.jpg" width="1920" height="1200" loading="lazy" alt="MC Clips Organizer showing a library of Minecraft clips"></figure>
+    </section>
+  </div>
+</main>
+<footer><span>Obliviex</span><a href="https://github.com/Obliviex">GitHub</a></footer>
+<script src="site.js"></script>
+</body>
+</html>
