@@ -5,6 +5,7 @@
 :root[data-look=todo] { --bg: #f5f0e6; --glow: #7fd3a0; --ink: #2d2d2d; --ink-2: #5f5c56; --accent: #27804a; --on-accent: #fff; --line: #ddd2bb; --shine: rgb(255 255 255 / .6); }
 :root[data-look=mc-clips] { --bg: #000; --glow: #1f56b8; --ink: #f4f5f8; --ink-2: #b2b5bd; --accent: #3d8bff; --on-accent: #08090c; }
 :root[data-look=thumbnail-maker] { --bg: #f1eeea; --glow: #ff9464; --ink: #26241f; --ink-2: #5e594f; --accent: #cf3a19; --on-accent: #fff; --line: #dfd8cf; --shine: rgb(255 255 255 / .6); }
+:root[data-look=corner-clock] { --bg: #e9f0fb; --glow: #5c9efa; --ink: #14203f; --ink-2: #4b5875; --accent: #2957d1; --on-accent: #fff; --line: #cbd8ee; --shine: rgb(255 255 255 / .6); }
 
 * { box-sizing: border-box; margin: 0; }
 html { scroll-behavior: smooth; background: var(--bg); transition: background .7s; }
