@@ -2,6 +2,7 @@
 @font-face { font-family: Unbounded; src: url(fonts/unbounded.woff2) format('woff2'); font-weight: 200 900; font-display: swap; }
 /* ---- looks: the page takes on the colors of whatever is on screen ---- */
 :root { --bg: #0e0b17; --glow: #6f4fe0; --ink: #f4f1fb; --ink-2: #b5aec7; --accent: #b59cff; --on-accent: #14111f; --line: rgb(255 255 255 / .16); --shine: rgb(255 255 255 / .12); --out: cubic-bezier(.22, 1, .36, 1); }
+:root[data-look=wildback] { --bg: #d9eef0; --glow: #ffc93c; --ink: #26354f; --ink-2: #4c5b73; --accent: #17807c; --on-accent: #fff; --line: #b9d9dc; --shine: rgb(255 255 255 / .6); }
 :root[data-look=todo] { --bg: #f5f0e6; --glow: #7fd3a0; --ink: #2d2d2d; --ink-2: #5f5c56; --accent: #27804a; --on-accent: #fff; --line: #ddd2bb; --shine: rgb(255 255 255 / .6); }
 :root[data-look=mc-clips] { --bg: #000; --glow: #1f56b8; --ink: #f4f5f8; --ink-2: #b2b5bd; --accent: #3d8bff; --on-accent: #08090c; }
 :root[data-look=thumbnail-maker] { --bg: #f1eeea; --glow: #ff9464; --ink: #26241f; --ink-2: #5e594f; --accent: #cf3a19; --on-accent: #fff; --line: #dfd8cf; --shine: rgb(255 255 255 / .6); }

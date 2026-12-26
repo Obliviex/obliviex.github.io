@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Obliviex: apps I've made</title>
-<meta name="description" content="Apps made by Obliviex: to.do, MC Clips Organizer, Thumbnail Maker, Corner Clock and Nod.">
+<meta name="description" content="Apps made by Obliviex: Wildback, to.do, MC Clips Organizer, Thumbnail Maker, Corner Clock and Nod.">
 <link rel="canonical" href="https://obliviex.github.io/">
 <meta property="og:title" content="Obliviex">
 <meta property="og:description" content="The apps I've made, all in one place.">
@@ -24,6 +24,7 @@
     <h1 aria-label="Obliviex">Obliviex</h1>
     <p data-blur>The apps I've made, all in one place.</p>
     <nav aria-label="Apps">
+      <a href="#wildback"><img src="img/wildback-icon.png" width="192" height="192" alt="">Wildback</a>
       <a href="#todo"><img src="img/todo-icon.png" width="192" height="192" alt="">to.do</a>
       <a href="#mc-clips"><img src="img/mc-clips-icon.png" width="192" height="192" alt="">MC Clips Organizer</a>
       <a href="#thumbnail-maker"><img src="img/thumbnail-maker-icon.png" width="192" height="192" alt="">Thumbnail Maker</a>
@@ -34,6 +35,20 @@
 
   <!-- To add an app: copy one <section>, change it, add its colors to style.css under "looks", and link it above. -->
   <div id="apps">
+    <section class="app" id="wildback" data-look="wildback">
+      <div class="about">
+        <img class="icon" src="img/wildback-icon.png" width="192" height="192" alt="" data-blur>
+        <h2 data-blur>Wildback</h2>
+        <p data-blur>A focus timer that brings a ruined planet back to life. Every minute you focus clears one piece of junk while you watch, and the trees, the animals and the clean sea come back.</p>
+        <p class="where" data-blur>For Macs with Apple Silicon. Free.</p>
+        <div class="links" data-blur>
+          <a class="btn" href="https://github.com/Obliviex/wildback/releases/latest/download/Wildback.dmg">Get it for Mac</a>
+          <a class="more" href="https://obliviex.github.io/wildback/">See what it does</a>
+        </div>
+      </div>
+      <figure><img src="img/wildback.jpg" width="1920" height="1200" alt="Wildback showing a healed beach town with gardens on its towers, flamingos on the sand and a focus timer below"></figure>
+    </section>
+
     <section class="app" id="todo" data-look="todo">
       <div class="about">
         <img class="icon" src="img/todo-icon.png" width="192" height="192" alt="" data-blur>
@@ -47,7 +62,7 @@
           <a class="more" href="https://obliviex.github.io/to.do/">See what it does</a>
         </div>
       </div>
-      <figure><img src="img/todo.jpg" width="1920" height="1200" alt="to.do showing five tasks sorted by priority, next to a chart of the last seven days"></figure>
+      <figure><img src="img/todo.jpg" width="1920" height="1200" loading="lazy" alt="to.do showing five tasks sorted by priority, next to a chart of the last seven days"></figure>
     </section>
 
     <section class="app" id="mc-clips" data-look="mc-clips">
